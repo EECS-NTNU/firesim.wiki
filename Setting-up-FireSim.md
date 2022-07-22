@@ -10,7 +10,7 @@ apt install build-essential wget m4 flex bison autoconf automake autotools-dev c
 ```
 
 Since these distros come with gcc-11 by default we need to checkout a subrepository manually and apply a patch before we can build the setup. Note this must be done every time the setup is build, since the scripts will reset the repository after being done! (We could fork this repo for this fix, but meh...)
-`
+```
 git submodule update --init sim/firesim-lib/src/main/cc/lib/elfutils
 git -C sim/firesim-lib/src/main/cc/lib/elfutils apply --ignore-whitespace <<EOF
 diff --git a/libdw/libdw.h b/libdw/libdw.h
@@ -40,7 +40,7 @@ index 24922eb8..bbc1fd7d 100644
  /* Supply the ABI-specified state of DWARF CFI before CIE initial programs.
  
 EOF
-`
+```
 
 Before running `build-setup.sh` make sure that the variable `RISCV` is unset and that *no* riscv toolchain is in your `PATH`.
 
