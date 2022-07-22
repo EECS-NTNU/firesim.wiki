@@ -45,6 +45,6 @@ EOF
 
 Before running `build-setup.sh` make sure that the variable `RISCV` is unset and that *no* riscv toolchain is in your `PATH`.
 
-FireSim 1.14.0 comes with sbt 1.5.5 which is compatible with openjdk-17 (not 18!).
+FireSim 1.14.0 comes with sbt 1.5.5 which is compatible with openjdk-11 (not 17 or 18).
 
 
