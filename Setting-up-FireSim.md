@@ -6,7 +6,7 @@ This page collects all the prerequisites and steps for setting up a local FireSi
 
 Packages:
 ```
-apt install build-essential wget m4 flex bison autoconf automake autotools-dev curl python3 libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev libgmp-dev libmpfr-dev libmpc-dev libglib2.0-dev libpixman-1-dev
+apt install device-tree-compiler build-essential wget m4 flex bison autoconf automake autotools-dev curl python3 libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev libgmp-dev libmpfr-dev libmpc-dev libglib2.0-dev libpixman-1-dev
 ```
 
 Since these distros come with gcc-11 by default we need to checkout a subrepository manually and apply a patch before we can build the setup. Note this must be done every time the setup is build, since the scripts will reset the repository after being done! (We could fork this repo for this fix, but meh...)
