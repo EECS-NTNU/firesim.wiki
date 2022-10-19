@@ -1,5 +1,23 @@
 This page collects all the prerequisites and steps for setting up a local FireSim installation.
 
+# FireSim 1.15.1
+
+## Ubuntu 22.04 LTS / Linux Mint 21
+
+Packages:
+```
+apt install device-tree-compiler build-essential wget m4 flex bison autoconf automake autotools-dev curl python3 libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev libgmp-dev libmpfr-dev libmpc-dev libglib2.0-dev libpixman-1-dev
+```
+
+Follow the instructions for installing anaconda at [https://docs.anaconda.com/anaconda/install/linux/](https://docs.anaconda.com/anaconda/install/linux/).
+
+```
+
+```
+pip install conda-lock
+conda install conda-lock
+```
+
 # FireSim 1.14.0
 
 ## Ubuntu 22.04 LTS / Linux Mint 21
