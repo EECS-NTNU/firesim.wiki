@@ -11,7 +11,7 @@ apt install device-tree-compiler build-essential wget m4 flex bison autoconf aut
 
 Follow the instructions for installing anaconda at [https://docs.anaconda.com/anaconda/install/linux/](https://docs.anaconda.com/anaconda/install/linux/).
 
-```
+
 
 ```
 pip install conda-lock
